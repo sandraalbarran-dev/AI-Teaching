@@ -121,8 +121,3 @@ Kowshik Padala, Thota Rahul, Peruri Teja Sai Sathwik, and Simi Surendran. "Affec
 This project is released under the MIT License.
 
 ---
-
-## 📧 Contact
-
-For questions, feedback, or collaborations, please contact the authors at:
-`{am.en.u4cse22245, am.en.u4cse22257, am.en.u4cse22271}@am.students.amrita.edu` or `simi@am.amrita.edu`.
